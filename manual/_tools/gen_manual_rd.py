@@ -17,6 +17,7 @@ RD = json.loads('[' + re.search(r'const RD=\[(.*?)\];', APP, re.S).group(1) + ']
 
 VER = 'Ver-6.1'
 REL = 'v6.1.7'
+TOOL = 'v6.1.14'   # 대상 프로그램 판(2026-12-14) — 위 값은 본문 · 변경 내역의 화면 대응 판
 DATE = '2026-11-24'
 DATE_SRC = '2026-11-12'  # KDS 원문 셀 대조 · 기상청 값 조회일
 PDF = 'RD_사용자매뉴얼_Ver-6.1.pdf'
@@ -88,7 +89,7 @@ S = []
 S.append(f"""{EXTRA_CSS}<section class="ch" id="ch0"><h2><span class="n">00</span>이 매뉴얼에 대하여</h2>
 <p class="lead">건축물 우수관경 산정 시스템은 지역을 고르고 지붕 면적과 드레인 수를 넣으면, 기상청 1시간 최다강수량과 {KDS}의 표 4.4-1~4.4-3으로 <b>우수 수직관 · 수평관 · 반원형 빗물받이 관경</b>을 고르고 A4 결과서로 출력하는 웹 도구입니다. 기본설계·실시설계의 우수 배관 검토에서 화면 순서대로 따라 하며 쓸 수 있도록 작성했습니다.</p>
 {K(T([
- ['대상 프로그램', f'건축물 우수관경 산정 시스템 <b>MANMIN {VER}</b>({REL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
+ ['대상 프로그램', f'건축물 우수관경 산정 시스템 <b>MANMIN {VER}</b>({TOOL}) — 탭 막대 「📘 매뉴얼」 버튼으로 이 문서가 열립니다'],
  ['접속 주소', f'<a href="{APP_URL}" target="_blank" rel="noopener">manminkim-eng.github.io/Roof-Drain</a>'],
  ['매뉴얼 판', f'<b>{VER}</b> (화면 표기와 같은 판 번호) · {DATE} 웹 {REL} 대응 고침 · 작성 김만민 건축사(㈜대성건축사사무소)'],
  ['내려받기', f'<a href="{PDF}" download>PDF(A4)</a> · <a href="../index.html">우수관경 산정 시스템 열기</a>'],
